@@ -10,7 +10,7 @@ to ship what is built with them.
 
 | | |
 |---|---|
-| **[Nuv Tools Framework](#nuv-tools-framework)** | 39 NuGet packages in 12 repositories, for .NET 8, 9 and 10 |
+| **[Nuv Tools Framework](#nuv-tools-framework)** | 42 NuGet packages in 12 repositories, for .NET 8, 9, 10 and 11 |
 | **[Azure templates](#azure-templates)** | Bicep modules and GitHub Actions workflows for provisioning and deploying on Azure |
 | **[Data Provider SDK](#data-provider-sdk)** | The .NET client for APIs published on the Nuv Tools Data Provider marketplace |
 
@@ -25,16 +25,16 @@ the ones it needs.
 |---|---|---|
 | Foundation | [nuvtools-common](https://github.com/nuvtools/nuvtools-common) | Cross-platform utilities for Web, Desktop and Mobile (MAUI) |
 | | [nuvtools-resources](https://github.com/nuvtools/nuvtools-resources) | English and Portuguese localization resources: actions, fields and message templates |
-| | [nuvtools-validation](https://github.com/nuvtools/nuvtools-validation) | Validators and data annotations, including Brazilian documents (CPF, CNPJ, phone, CEP) |
+| | [nuvtools-validation](https://github.com/nuvtools/nuvtools-validation) | Validators, formatters and data annotations, including Brazilian documents (CPF, CNPJ, phone, CEP) |
 | Data | [nuvtools-data](https://github.com/nuvtools/nuvtools-data) | Paging, sorting and filtering, and Entity Framework Core helpers for SQL Server and PostgreSQL |
-| Web | [nuvtools-aspnetcore](https://github.com/nuvtools/nuvtools-aspnetcore) | ASP.NET Core, Blazor and MudBlazor helpers |
-| Security | [nuvtools-security](https://github.com/nuvtools/nuvtools-security) | JWT, cryptography, CAPTCHA, and facial and certificate verification |
+| Web | [nuvtools-aspnetcore](https://github.com/nuvtools/nuvtools-aspnetcore) | ASP.NET Core, Blazor and MudBlazor helpers, and Blazor components for camera, signature pad, QR codes and text diff |
+| Security | [nuvtools-security](https://github.com/nuvtools/nuvtools-security) | JWT, cryptography, CAPTCHA, Entra service-to-service authentication, Key Vault signing, and phone, facial and certificate verification |
 | | [nuvtools-security-identity](https://github.com/nuvtools/nuvtools-security-identity) | Permission-based authorization and user management on ASP.NET Identity |
 | Integration | [nuvtools-notification](https://github.com/nuvtools/nuvtools-notification) | E-mail, messaging and real-time notifications |
 | | [nuvtools-payment](https://github.com/nuvtools/nuvtools-payment) | Provider-neutral payment contracts, with Stripe and Omie clients |
 | | [nuvtools-storage](https://github.com/nuvtools/nuvtools-storage) | File storage abstractions, with Azure Blob Storage |
 | | [nuvtools-blockchain](https://github.com/nuvtools/nuvtools-blockchain) | Tamper-evident ledger abstractions, with Azure Confidential Ledger |
-| Reporting | [nuvtools-report](https://github.com/nuvtools/nuvtools-report) | PDF, Excel and CSV reports, and fixed-length file reading |
+| Reporting | [nuvtools-report](https://github.com/nuvtools/nuvtools-report) | PDF, Excel and CSV reports, section documents, and Excel, CSV and fixed-length file reading |
 
 The full list, one row per package with its NuGet link, is in the
 **[package catalog](https://github.com/nuvtools/.github/blob/main/profile/PACKAGES.md)**.

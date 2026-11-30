@@ -33,6 +33,8 @@ stores a file does not move.
 | `NuvTools.Payment` | `NuvTools.Payment.Stripe.ApiClient` |
 | `NuvTools.Security` (facial verification) | `NuvTools.Security.Biometrics.Serpro` |
 | `NuvTools.Security` (certificate authentication) | `NuvTools.Security.Certificate.Lacuna` |
+| `NuvTools.Security` (signing keys) | `NuvTools.Security.Signing.Azure` |
+| `NuvTools.Security` (phone verification) | `NuvTools.Security.Verification.Twilio` |
 | `NuvTools.Data.EntityFrameworkCore` | `NuvTools.Data.EntityFrameworkCore.SqlServer`, `NuvTools.Data.EntityFrameworkCore.PostgreSQL` |
 | `NuvTools.Report` | `NuvTools.Report.Pdf`, `NuvTools.Report.Sheet`, `NuvTools.Report.FixedLength` |
 
@@ -71,7 +73,13 @@ flowchart LR
     Serpro[Security.Biometrics.Serpro] --> Sec
     Serpro --> Validation[Validation]
     Lacuna[Security.Certificate.Lacuna] --> Sec
+    Signing[Security.Signing.Azure] --> Sec
+    Twilio[Security.Verification.Twilio] --> Sec
+    Entra[Security.AspNetCore.Entra]
 ```
+
+`Security.AspNetCore.Entra`, the service-to-service authentication with a Microsoft Entra workload
+token, stands on its own and references no other Nuv Tools package.
 
 ### Security.Identity
 
@@ -133,8 +141,11 @@ flowchart TB
 
 ## Versioning and targets
 
-- The current package versions are in the **10.x** line.
+- The current package versions are in the **11.x** line: the major version follows .NET, a minor
+  version marks a breaking change, and everything else is a patch.
 - Each package is versioned on its own; two packages from the same repository can carry different
   version numbers.
-- The packages target **.NET 8, 9 and 10**, except `NuvTools.Payment.Stripe.ApiClient` and
-  `NuvTools.Payment.Omie.ApiClient`, which target .NET 10 only.
+- The packages target **.NET 8, 9, 10 and 11**, except `NuvTools.Payment.Stripe.ApiClient` and
+  `NuvTools.Payment.Omie.ApiClient`, which target .NET 10 and 11.
+- Each target framework gets the Microsoft dependencies of its own .NET line (8.0.x on .NET 8,
+  11.0.x on .NET 11), so installing a package never pulls a newer runtime generation into an app.
