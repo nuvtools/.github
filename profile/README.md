@@ -10,7 +10,7 @@ to ship what is built with them.
 
 | | |
 |---|---|
-| **[Nuv Tools Framework](#nuv-tools-framework)** | 42 NuGet packages in 12 repositories, for .NET 8, 9, 10 and 11 |
+| **[Nuv Tools Framework](#nuv-tools-framework)** | 43 NuGet packages in 12 repositories, for .NET 8, 9, 10 and 11 |
 | **[Azure templates](#azure-templates)** | Bicep modules and GitHub Actions workflows for provisioning and deploying on Azure |
 | **[Data Provider SDK](#data-provider-sdk)** | The .NET client for APIs published on the Nuv Tools Data Provider marketplace |
 
@@ -26,7 +26,7 @@ the ones it needs.
 | Foundation | [nuvtools-common](https://github.com/nuvtools/nuvtools-common) | Cross-platform utilities for Web, Desktop and Mobile (MAUI) |
 | | [nuvtools-resources](https://github.com/nuvtools/nuvtools-resources) | English and Portuguese localization resources: actions, fields and message templates |
 | | [nuvtools-validation](https://github.com/nuvtools/nuvtools-validation) | Validators, formatters and data annotations, including Brazilian documents (CPF, CNPJ, phone, CEP) |
-| Data | [nuvtools-data](https://github.com/nuvtools/nuvtools-data) | Paging, sorting and filtering, and Entity Framework Core helpers for SQL Server and PostgreSQL |
+| Data | [nuvtools-data](https://github.com/nuvtools/nuvtools-data) | Paging, sorting and filtering, and Entity Framework Core helpers for SQL Server, PostgreSQL and SQLite |
 | Web | [nuvtools-aspnetcore](https://github.com/nuvtools/nuvtools-aspnetcore) | ASP.NET Core, Blazor and MudBlazor helpers, and Blazor components for camera, signature pad, QR codes and text diff |
 | Security | [nuvtools-security](https://github.com/nuvtools/nuvtools-security) | JWT, cryptography, CAPTCHA, Entra service-to-service authentication, Key Vault signing, and phone, facial and certificate verification |
 | | [nuvtools-security-identity](https://github.com/nuvtools/nuvtools-security-identity) | Permission-based authorization and user management on ASP.NET Identity |

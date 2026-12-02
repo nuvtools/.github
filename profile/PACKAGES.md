@@ -38,6 +38,7 @@ Microsoft dependencies of its own .NET line. All of them are MIT-licensed.
 | [NuvTools.Data.EntityFrameworkCore](https://www.nuget.org/packages/NuvTools.Data.EntityFrameworkCore) | ![NuGet](https://img.shields.io/nuget/v/NuvTools.Data.EntityFrameworkCore) | `DbContextBase` with CRUD operations, Result-pattern error handling, transactions, bulk operations, and a convention that stores every date and time in UTC |
 | [NuvTools.Data.EntityFrameworkCore.SqlServer](https://www.nuget.org/packages/NuvTools.Data.EntityFrameworkCore.SqlServer) | ![NuGet](https://img.shields.io/nuget/v/NuvTools.Data.EntityFrameworkCore.SqlServer) | SQL Server registration and configuration for the package above, including Microsoft Entra ID sign-in |
 | [NuvTools.Data.EntityFrameworkCore.PostgreSQL](https://www.nuget.org/packages/NuvTools.Data.EntityFrameworkCore.PostgreSQL) | ![NuGet](https://img.shields.io/nuget/v/NuvTools.Data.EntityFrameworkCore.PostgreSQL) | PostgreSQL registration and configuration for the package above |
+| [NuvTools.Data.EntityFrameworkCore.Sqlite](https://www.nuget.org/packages/NuvTools.Data.EntityFrameworkCore.Sqlite) | ![NuGet](https://img.shields.io/nuget/v/NuvTools.Data.EntityFrameworkCore.Sqlite) | SQLite registration and configuration for the package above, for local and embedded databases |
 
 ## Web
 

@@ -35,7 +35,7 @@ stores a file does not move.
 | `NuvTools.Security` (certificate authentication) | `NuvTools.Security.Certificate.Lacuna` |
 | `NuvTools.Security` (signing keys) | `NuvTools.Security.Signing.Azure` |
 | `NuvTools.Security` (phone verification) | `NuvTools.Security.Verification.Twilio` |
-| `NuvTools.Data.EntityFrameworkCore` | `NuvTools.Data.EntityFrameworkCore.SqlServer`, `NuvTools.Data.EntityFrameworkCore.PostgreSQL` |
+| `NuvTools.Data.EntityFrameworkCore` | `NuvTools.Data.EntityFrameworkCore.SqlServer`, `NuvTools.Data.EntityFrameworkCore.PostgreSQL`, `NuvTools.Data.EntityFrameworkCore.Sqlite` |
 | `NuvTools.Report` | `NuvTools.Report.Pdf`, `NuvTools.Report.Sheet`, `NuvTools.Report.FixedLength` |
 
 ## Dependencies between packages
@@ -56,6 +56,7 @@ flowchart BT
     DataEF[Data.EntityFrameworkCore] --> Data[Data]
     DataSql[Data.EntityFrameworkCore.SqlServer] --> DataEF
     DataPg[Data.EntityFrameworkCore.PostgreSQL] --> DataEF
+    DataSqlite[Data.EntityFrameworkCore.Sqlite] --> DataEF
 
     AspEF[AspNetCore.EntityFrameworkCore] --> Asp[AspNetCore]
     AspEF --> DataEF
@@ -129,7 +130,7 @@ flowchart TB
     end
 
     subgraph infrastructure[Infrastructure]
-        persistence["Persistence<br/>NuvTools.Data.EntityFrameworkCore<br/>SqlServer or PostgreSQL"]
+        persistence["Persistence<br/>NuvTools.Data.EntityFrameworkCore<br/>SqlServer, PostgreSQL or Sqlite"]
         providers["Providers<br/>Storage.Azure, Mail.Smtp, Messaging.Azure.ServiceBus,<br/>Payment.Stripe.ApiClient, Report.Pdf and the others"]
     end
 
